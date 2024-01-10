@@ -1,4 +1,4 @@
-# Nancy's Pretty Dice Roller
+# About Nancy's Pretty Dice Roller
 
 [Download on itch.io](https://nancymakesthings.itch.io/pretty-dice-roller)
 
