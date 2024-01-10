@@ -2,7 +2,9 @@
 
 [Download on itch.io](https://nancymakesthings.itch.io/pretty-dice-roller)
 
-Nancy's Pretty Dice Roller is a physics based dice roller with a focus on graphical fidelity. It's a personal project exploring Unreal Engine's Lumen global illumination system capabilities and also a way to have fun throwing pretty dice around. Generally follows [Unreal's style guide](https://docs.unrealengine.com/5.3/en-US/epic-cplusplus-coding-standard-for-unreal-engine/). 
+Nancy's Pretty Dice Roller is a physics based dice roller with a focus on graphical fidelity. It's a personal project exploring Unreal Engine's Lumen global illumination system capabilities and also a way to have fun throwing pretty dice around. 
+
+Generally follows [Unreal's style guide](https://docs.unrealengine.com/5.3/en-US/epic-cplusplus-coding-standard-for-unreal-engine/). 
 
 ## Preview Images
 
