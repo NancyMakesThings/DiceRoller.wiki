@@ -12,4 +12,4 @@ Generally follows [Unreal's style guide](https://docs.unrealengine.com/5.3/en-US
 
 <img src="https://github.com/NancyMakesThings/DiceRoller/assets/137015889/7ca45389-888a-4e93-b282-e80458ce977d" width="1024">
 
-<img src="https://github.com/NancyMakesThings/DiceRoller/assets/137015889/4ffcb993-6457-4629-a154-7f99b15da5ed" width="1024")
+<img src="https://github.com/NancyMakesThings/DiceRoller/assets/137015889/4ffcb993-6457-4629-a154-7f99b15da5ed" width="1024">
