@@ -8,7 +8,7 @@ Generally follows [Unreal's style guide](https://docs.unrealengine.com/5.3/en-US
 
 ## Preview Images
 
-[![Youtube Link](https://img.youtube.com/vi/0j01WDWVCmY/0.jpg)](https://www.youtube.com/watch?v=0j01WDWVCmY)
+[![Youtube Link](https://img.youtube.com/vi/0j01WDWVCmY/hqdefault.jpg)](https://www.youtube.com/watch?v=0j01WDWVCmY)
 
 <img src="https://github.com/NancyMakesThings/DiceRoller/assets/137015889/7b2d49b0-a073-4864-a61b-dbef76f403eb" width="1024">
 
