@@ -6,9 +6,9 @@ Nancy's Pretty Dice Roller is a physics based dice roller with a focus on graphi
 
 Generally follows [Unreal's style guide](https://docs.unrealengine.com/5.3/en-US/epic-cplusplus-coding-standard-for-unreal-engine/). 
 
-## Demo
+## Demo Video
 
-[![Youtube Link](https://img.youtube.com/vi/0j01WDWVCmY/hqdefault.jpg)](https://www.youtube.com/watch?v=0j01WDWVCmY)
+[![Youtube Link](https://github.com/NancyMakesThings/DiceRoller/assets/137015889/2dcb2490-edc1-42bc-9c49-14243b0bbeb9)](https://www.youtube.com/watch?v=0j01WDWVCmY)
 
 ## Preview Images
 
